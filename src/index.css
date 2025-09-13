@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+body {
+  height: 100vh;
+  margin: 0;
+  box-sizing: border-box;
+  //background-color: black;
+  //display: flex;
+  //align-items: center;
+  //justify-content: center;
+}
+
+.box {
+  width: 200px;
+  height: 200px;
+  border-radius: 100%;
+  background: yellow;
+}
+
